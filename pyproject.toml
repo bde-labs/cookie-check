@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cookie-check"
+version = "0.1.0"
+description = "Offline RFC 6265 checker that shows how a saved Set-Cookie line and its cookie dates must be read."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["cookies", "set-cookie", "rfc6265", "http", "cookie-date", "linter", "parser-differential"]
+dependencies = []
+
+[project.scripts]
+cookie-check = "cookie_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/cookie-check"
+Issues = "https://github.com/bde-labs/cookie-check/issues"
+
+[tool.setuptools]
+packages = ["cookie_check"]

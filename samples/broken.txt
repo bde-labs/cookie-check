@@ -1,0 +1,4 @@
+theme=dark mode; Path=/
+=novalue
+cart=3; Max-Age=abc; Expires=31 Feb 2021 08:49:37 GMT
+lang=en;Secure; Max-Age=60; Max-Age=0; SameSite=Lax
