@@ -1,0 +1,3 @@
+Set-Cookie: theme=dark; Path=/; Secure; HttpOnly
+lang="en-US"; Domain=example.com; Max-Age=3600
+cart=3; Expires=Wed, 09 Jun 2021 10:18:14 GMT; Path=/shop
