@@ -11,12 +11,23 @@ requires-python = ">=3.9"
 license = "MIT"
 keywords = ["cookies", "set-cookie", "rfc6265", "http", "cookie-date", "linter", "parser-differential"]
 dependencies = []
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Utilities",
+]
 
 [project.scripts]
 cookie-check = "cookie_check.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/bde-labs/cookie-check"
+Repository = "https://github.com/bde-labs/cookie-check"
 Issues = "https://github.com/bde-labs/cookie-check/issues"
 
 [tool.setuptools]
